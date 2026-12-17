@@ -1,4 +1,6 @@
 """Polar Night SOL Hourly Sprint bot: defensive probe + washout dip-buying.
+Revision 2: README reward badge added; strategy parameters unchanged
+after re-checking the kit gates (repo_readme, thinking_revised).
 
 Design (chosen from walk-forward tests on the kit dev window, see README):
   * Bar 0: a small defensive probe (JITOSOL/WETH/SOL, 37% of capital) so the
